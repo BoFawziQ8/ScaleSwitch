@@ -1,0 +1,14 @@
+# Build output
+bin/
+obj/
+dist/
+
+# Visual Studio / Rider
+.vs/
+*.user
+*.suo
+.idea/
+
+# Local scratch
+.tmp-shot/
+*.log
